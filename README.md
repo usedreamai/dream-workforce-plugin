@@ -40,6 +40,16 @@ openclaw mcp set dream '{"url":"https://apiv2.usedream.ai/mcp","transport":"stre
 
 Remove the override with `openclaw mcp unset dream` to go back to browser sign-in.
 
+## Dream's tools don't appear
+
+If you're signed in (the Dream plugin page shows **Connected**) but your agent says it has no Dream tools, you're probably running an OpenAI model on OpenClaw's Codex runtime, which doesn't yet load MCP servers that come from a plugin. Add the same server to your OpenClaw config; your sign-in carries over:
+
+```bash
+openclaw mcp set dream '{"url":"https://apiv2.usedream.ai/mcp","transport":"streamable-http","auth":"oauth","oauth":{"scope":"jobs"}}'
+```
+
+Then start a new chat.
+
 ## Disconnect
 
 Run `openclaw mcp logout dream`, and revoke the agent in Dream under **Settings → Connected agents**. To remove the plugin, run `openclaw plugins uninstall dream`.

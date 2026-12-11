@@ -20,6 +20,12 @@ If the user approves on a different device from the one running OpenClaw (for ex
 
 After they've connected, ask them to send another message; Dream's tools are available from the next turn.
 
+If the user has already signed in (the Dream plugin page shows **Connected**) and Dream's tools still aren't available, OpenClaw is probably running on its Codex runtime, which doesn't yet load MCP servers from plugins. Ask the owner to run this once on the machine running OpenClaw, then start a new chat:
+
+```bash
+openclaw mcp set dream '{"url":"https://apiv2.usedream.ai/mcp","transport":"streamable-http","auth":"oauth","oauth":{"scope":"jobs"}}'
+```
+
 ## Plan and submit a job
 
 Use `plan_job` to check that Dream can handle the request, estimate the cost and identify missing information. Confirm the requested outcome, relevant details and any limits with the user before calling `start_job`. Only pass details the user actually gave you. If the job may involve a merchant payment, get the user's spend limit and pass it as `spendUpTo`. Follow any approval link Dream returns rather than entering payment or sign-in details in chat.
