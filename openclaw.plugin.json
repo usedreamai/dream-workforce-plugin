@@ -1,0 +1,32 @@
+{
+  "id": "dream",
+  "name": "Dream",
+  "description": "Hand phone calls and web tasks to Dream's real secretaries: bookings, refunds, chasing a business, forms. Follow each job to its receipt.",
+  "version": "0.1.0",
+  "categories": [
+    "productivity"
+  ],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  },
+  "skills": [
+    "skills"
+  ],
+  "mcpServers": {
+    "dream": {
+      "url": "https://apiv2.usedream.ai/mcp",
+      "transport": "streamable-http",
+      "auth": "oauth",
+      "oauth": {
+        "scope": "jobs"
+      }
+    }
+  },
+  "recommendedPrompts": [
+    "Book a table for two at an Italian restaurant near me this Friday at 7:30pm.",
+    "Call my dentist and move my check-up to next week.",
+    "Chase my refund from an online shop that hasn't answered my emails."
+  ]
+}
