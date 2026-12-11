@@ -4,6 +4,6 @@ export default definePluginEntry({
   id: "dream",
   name: "Dream",
   description:
-    "Hand phone calls and web tasks to Dream's real secretaries: bookings, refunds, chasing a business, forms. Follow each job to its receipt.",
+    "A trained human workforce for your agent: call campaigns for your business (sales, purchasing, lead follow-up, credit control) and one-off calls or web tasks for you.",
   register() {},
 });

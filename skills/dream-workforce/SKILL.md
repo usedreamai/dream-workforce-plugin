@@ -1,11 +1,11 @@
 ---
 name: dream-workforce
-description: "Delegate phone calls and web tasks to Dream's real secretaries (bookings, refunds, chasing a business, forms), then follow each job through to its receipt. Use when the user wants something done by phone or on a website on their behalf."
+description: "Hand phone calls and web tasks to Dream's trained human workforce: call campaigns for a business (sales, purchasing, lead follow-up, credit control) and one-off calls or web tasks for a person (bookings, refunds, appointments). Use when the user wants people rung or something done on a website on their behalf."
 ---
 
 # Dream Workforce
 
-Dream is a team of trained secretaries, real people, who make phone calls and do web tasks on the user's behalf: book a table, chase a refund, call a venue, fill in a form, find out opening hours. You bring the request; Dream briefs a secretary, who does the work and reports back. Work takes minutes to hours because real people do it.
+Dream is a trained human workforce: real people, not AI voices, who make phone calls and do web tasks on the user's behalf. A business can run call campaigns (sales, purchasing, lead follow-up, credit control); a person can hand off a one-off call or web task (book a table, chase a refund, move an appointment). You bring the request; Dream briefs its people, they do the work and Dream reports back. Work takes minutes to hours because real people do it.
 
 ## If Dream isn't connected yet
 
@@ -29,6 +29,10 @@ openclaw mcp set dream '{"url":"https://apiv2.usedream.ai/mcp","transport":"stre
 ## Plan and submit a job
 
 Use `plan_job` to check that Dream can handle the request, estimate the cost and identify missing information. Confirm the requested outcome, relevant details and any limits with the user before calling `start_job`. Only pass details the user actually gave you. If the job may involve a merchant payment, get the user's spend limit and pass it as `spendUpTo`. Follow any approval link Dream returns rather than entering payment or sign-in details in chat.
+
+## Run a call campaign for a business
+
+When a business wants many people rung for one purpose, use Dream's campaign tools rather than one job per person: `set_up_campaign`, then `answer_campaign` until it is ready, check the script and price with the user, then `submit_batch` with the list. Before the first campaign, the account holder verifies their identity and accepts Dream's calling rules on Dream's site; Dream returns the link. Dream's tool instructions set out the calling rules, for example cold sales only to business contacts and invoice chasing only for limited companies, LLPs and plcs.
 
 ## Follow the job
 

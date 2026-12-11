@@ -1,6 +1,11 @@
 # Dream for OpenClaw
 
-Hand phone calls and web tasks to [Dream](https://usedream.ai/connect)'s real secretaries: book a table, chase a refund, call a venue, fill in a form. Your OpenClaw agent plans the job with Dream, Dream's secretaries do the work, and the agent follows it through to the receipt.
+A trained human workforce for your OpenClaw agent. Real people at [Dream](https://usedream.ai/connect) make the calls and do the web tasks, not AI voices; your agent briefs them and gets the results back.
+
+- **For your business:** call campaigns for sales, purchasing, lead follow-up and credit control. Your agent sets up the campaign, checks the script and price with you, sends the list and reads back what happened on every call.
+- **For you:** one-off phone calls and web tasks, like booking a table, chasing a refund or moving an appointment. Your agent plans the job with Dream and follows it through to the receipt.
+
+Before the first campaign, the account holder verifies their identity and accepts Dream's calling rules on Dream's site. See [what Dream can do](https://usedream.ai/connect/docs#capabilities).
 
 ## Install
 

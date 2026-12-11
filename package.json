@@ -1,7 +1,7 @@
 {
   "name": "@usedream/dream-workforce",
-  "version": "0.1.0",
-  "description": "OpenClaw plugin for Dream: hand phone calls and web tasks to Dream's real secretaries.",
+  "version": "0.1.1",
+  "description": "A trained human workforce for your OpenClaw agent: business call campaigns and one-off calls or web tasks, done by real people at Dream.",
   "license": "MIT",
   "type": "module",
   "homepage": "https://usedream.ai/connect",
@@ -9,7 +9,12 @@
     "type": "git",
     "url": "https://github.com/usedreamai/dream-workforce-plugin"
   },
-  "keywords": ["openclaw", "openclaw-plugin", "mcp", "dream"],
+  "keywords": [
+    "openclaw",
+    "openclaw-plugin",
+    "mcp",
+    "dream"
+  ],
   "files": [
     "index.js",
     "openclaw.plugin.json",
@@ -22,7 +27,9 @@
     "openclaw": ">=2026.12.1"
   },
   "openclaw": {
-    "extensions": ["./index.js"],
+    "extensions": [
+      "./index.js"
+    ],
     "compat": {
       "pluginApi": ">=2026.12.1"
     },

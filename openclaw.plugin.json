@@ -1,10 +1,10 @@
 {
   "id": "dream",
   "name": "Dream",
-  "description": "Hand phone calls and web tasks to Dream's real secretaries: bookings, refunds, chasing a business, forms. Follow each job to its receipt.",
-  "version": "0.1.0",
+  "description": "A trained human workforce for your agent: call campaigns for your business (sales, purchasing, lead follow-up, credit control) and one-off calls or web tasks for you.",
+  "version": "0.1.1",
   "categories": [
-    "productivity"
+    "sales-marketing"
   ],
   "configSchema": {
     "type": "object",
@@ -25,8 +25,8 @@
     }
   },
   "recommendedPrompts": [
-    "Book a table for two at an Italian restaurant near me this Friday at 7:30pm.",
-    "Call my dentist and move my check-up to next week.",
-    "Chase my refund from an online shop that hasn't answered my emails."
+    "Set up a sales campaign to call the coffee shops on my list and offer a 15-minute demo of our packaging.",
+    "Chase the overdue invoices on my list (all limited companies) and get an expected payment date for each.",
+    "Book a table for two at an Italian restaurant near me this Friday at 7:30pm."
   ]
 }
